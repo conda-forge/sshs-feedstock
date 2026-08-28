@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.7.2"
+  version: "4.8.0"
 
 package:
   name: sshs
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/quantumsheep/sshs/archive/refs/tags/${{ version }}.tar.gz
-  sha256: cb14fd50599bfb8de3f04b00cffb8eac9207f67e0ebbdd9380c311d141882f3b
+  sha256: d78c9a4b63fe7e1b6f4ea7de8910a28a6caa745f53a76feff59a3a580a9f6268
 
 build:
   number: 0
